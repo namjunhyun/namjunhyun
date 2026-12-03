@@ -13,6 +13,9 @@ Humanoid robot learning · Visual SLAM · Navigation · HRI
 **[MoLBWA](https://github.com/namjunhyun/MoLBWA)** — Wearable gaze-in-world 3D mapping
 Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to recover, in real time, the 3D point the user is looking at. (Python · C++)
 
+**[slam-drift-risk-forecast](https://github.com/namjunhyun/slam-drift-risk-forecast)** — ML forecasting of Visual SLAM drift *(Best Research Group Award)*
+Predicts whether ORB-SLAM3's local scale error will exceed 25% in the next second from 23 runtime-telemetry features; run-median ROC-AUC 0.947 on EuRoC Machine Hall. (Python · scikit-learn)
+
 **[g1-nav-stack](https://github.com/namjunhyun/g1-nav-stack)** — Real-hardware navigation for Unitree G1
 Livox MID360 + FAST-LIO2 mapping, Nav2 waypoint and room-level navigation, UDP velocity bridge, YOLO-World open-vocabulary object check, and a JSON-over-TCP API for high-level modules. (Python · ROS 2)
 
@@ -36,7 +39,7 @@ GVHMR human motion recovery, GMR retargeting with arm IK fixes, BeyondMimic / SO
 - Teaching Assistant, Programming (1), Incheon National University — Spring 2026
 
 ### Awards & Honors
-- **Best Research Group Award**, The 7th Korea Artificial Intelligence Conference — Nov. 2026
+- **Best Research Group Award**, The 7th Korea Artificial Intelligence Conference — Nov. 2026 · [slam-drift-risk-forecast](https://github.com/namjunhyun/slam-drift-risk-forecast)
 - **Bronze Prize**, 2026 SSKU Consortium Capstone Design Competition (Team MoLBWA) — Nov. 2026
 - **Grand Prize (1st Place)**, 2026 Capstone Design Competition, *"Low-Cost Eye-Tracking Glasses for HRI Applications"* (Team MoLBWA, Team Leader) — Oct. 2026
 - **Grand Prize**, Baeum Hanmadang (Session 2), *"AI Unmanned Surface Vehicle (USV) for Community Environmental Awareness"* — 2026 · [usv-camera](https://github.com/namjunhyun/usv-camera)

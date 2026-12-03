@@ -10,9 +10,6 @@ Humanoid robot learning · Visual SLAM · Navigation · HRI
 
 ### Featured Projects
 
-**[HDS](https://github.com/namjunhyun/HDS)** — Visual SLAM drift anticipation
-Real-time prediction of drift risk during ORB-SLAM3 runs. (Python · C++)
-
 **[MoLBWA](https://github.com/namjunhyun/MoLBWA)** — Wearable gaze-in-world 3D mapping
 Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to recover, in real time, the 3D point the user is looking at. (Python · C++)
 
@@ -51,7 +48,6 @@ GVHMR human motion recovery, GMR retargeting with arm IK fixes, BeyondMimic / SO
 ### Research Projects
 - **Gaze-Commanded Humanoid Navigation via Markerless Human–Robot Map Registration** *(ongoing)*
 - **Motion-Tracking Policy for Unitree G1** *(ongoing)*
-- **Learning-Based Prediction of Visual SLAM Drift** — [HDS](https://github.com/namjunhyun/HDS)
 - **Gaze-Controlled Robot Arm for Assistive Pick-and-Place** (Team MoLBWA) — [MoLBWA](https://github.com/namjunhyun/MoLBWA)
 - **Closed-Loop Replanning Navigation Stack on Unitree G1** — Nav2, LiDAR SLAM (FAST-LIO2), local LLM (Qwen3)
 

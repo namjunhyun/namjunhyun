@@ -18,7 +18,11 @@ Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to rec
 **[unita_minicar_master](https://github.com/namjunhyun/unita_minicar_master)** — Autonomous mini-car
 ROS 2 Humble + Arduino. YOLOv8 lane/obstacle detection, RPLIDAR fusion, lattice planning + pure pursuit steering. (C++ · Python)
 
-**[TEAM_B](https://github.com/namjunhyun/TEAM_B)** — Summer team web project (Java · Spring · Docker)
+**Unitree G1 Humanoid** *(private)*
+- **Locomotion RL** — G1 walking policy trained in Isaac Lab
+- **Sim2Sim** — Isaac Lab policy transferred to and validated in MuJoCo
+- **Motion tracking** — human dance video → retargeting → tracking policy, deployed on the real robot
+- **Autonomous navigation** — FAST-LIO + Nav2 stack on the real G1, waypoint navigation
 
 ---
 
@@ -55,4 +59,4 @@ ROS 2 Humble + Arduino. YOLOv8 lane/obstacle detection, RPLIDAR fusion, lattice 
 ---
 
 ### Tech
-`Python` `C++` `ROS 2` `Isaac Lab` `MuJoCo` `PyTorch` `ORB-SLAM3` `FAST-LIO2` `Nav2` `OpenCV` `YOLOv8` `Arduino` `Java/Spring` `Docker` `Linux`
+`Python` `C++` `ROS 2` `Isaac Lab` `MuJoCo` `PyTorch` `ORB-SLAM3` `FAST-LIO2` `Nav2` `OpenCV` `YOLOv8` `Arduino` `Docker` `Linux`

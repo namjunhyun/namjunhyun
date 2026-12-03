@@ -7,6 +7,21 @@ Humanoid robot learning · Visual SLAM · Navigation · HRI
 
 ---
 
+### Featured Projects
+
+**[HDS](https://github.com/namjunhyun/HDS)** — Visual SLAM drift anticipation
+Real-time prediction of drift risk during ORB-SLAM3 runs. (Python · C++)
+
+**[MoLBWA](https://github.com/namjunhyun/MoLBWA)** — Wearable gaze-in-world 3D mapping
+Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to recover, in real time, the 3D point the user is looking at. (Python · C++)
+
+**[unita_minicar_master](https://github.com/namjunhyun/unita_minicar_master)** — Autonomous mini-car
+ROS 2 Humble + Arduino. YOLOv8 lane/obstacle detection, RPLIDAR fusion, lattice planning + pure pursuit steering. (C++ · Python)
+
+**[TEAM_B](https://github.com/namjunhyun/TEAM_B)** — Summer team web project (Java · Spring · Docker)
+
+---
+
 ### Education
 - **B.S., AI Information and Telecommunication Engineering**, Incheon National University, 2022 – 2028 (expected)
   Advisor: Dr. Wonse Jo
@@ -40,4 +55,4 @@ Humanoid robot learning · Visual SLAM · Navigation · HRI
 ---
 
 ### Tech
-`Python` `C++` `ROS 2` `Isaac Lab` `MuJoCo` `PyTorch` `ORB-SLAM3` `FAST-LIO2` `Nav2` `OpenCV` `YOLOv8` `Arduino` `Docker` `Linux`
+`Python` `C++` `ROS 2` `Isaac Lab` `MuJoCo` `PyTorch` `ORB-SLAM3` `FAST-LIO2` `Nav2` `OpenCV` `YOLOv8` `Arduino` `Java/Spring` `Docker` `Linux`

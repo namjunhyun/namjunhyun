@@ -22,6 +22,8 @@ Livox MID360 + FAST-LIO2 mapping, Nav2 waypoint and room-level navigation, UDP v
 **[g1-dance](https://github.com/namjunhyun/g1-dance)** — Dance video → Unitree G1 whole-body dance
 GVHMR human motion recovery, GMR retargeting with arm IK fixes, BeyondMimic / SONIC tracking, MuJoCo sim2sim, real-robot run. (Python · Isaac Lab · MuJoCo)
 
+**More** — [g1-dance-deploy](https://github.com/namjunhyun/g1-dance-deploy) (onboard Jetson runtime for the dance policy) · [usv-camera](https://github.com/namjunhyun/usv-camera) (ROS 2 camera streaming for an AI surface vehicle) · [mujoco-op3](https://github.com/namjunhyun/mujoco-op3) (ROBOTIS OP3 control in MuJoCo)
+
 **Unitree G1 Humanoid** *(private)*
 - **Locomotion RL** — G1 walking policy trained in Isaac Lab
 - **Sim2Sim** — Isaac Lab policy transferred to and validated in MuJoCo
@@ -40,7 +42,7 @@ GVHMR human motion recovery, GMR retargeting with arm IK fixes, BeyondMimic / SO
 - **Best Research Group Award**, The 7th Korea Artificial Intelligence Conference — Nov. 2026
 - **Bronze Prize**, 2026 SSKU Consortium Capstone Design Competition (Team MoLBWA) — Nov. 2026
 - **Grand Prize (1st Place)**, 2026 Capstone Design Competition, *"Low-Cost Eye-Tracking Glasses for HRI Applications"* (Team MoLBWA, Team Leader) — Oct. 2026
-- **Grand Prize**, Baeum Hanmadang (Session 2), *"AI Unmanned Surface Vehicle (USV) for Community Environmental Awareness"* — 2026
+- **Grand Prize**, Baeum Hanmadang (Session 2), *"AI Unmanned Surface Vehicle (USV) for Community Environmental Awareness"* — 2026 · [usv-camera](https://github.com/namjunhyun/usv-camera)
 - **Selected for Oral Presentation**, IFAC World Congress 2026 Late-Breaking Report — 2026
 
 ### Publications

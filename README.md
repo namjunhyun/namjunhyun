@@ -16,14 +16,13 @@ Real-time prediction of drift risk during ORB-SLAM3 runs. (Python · C++)
 **[MoLBWA](https://github.com/namjunhyun/MoLBWA)** — Wearable gaze-in-world 3D mapping
 Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to recover, in real time, the 3D point the user is looking at. (Python · C++)
 
-**[unita_minicar_master](https://github.com/namjunhyun/unita_minicar_master)** — Autonomous mini-car
-ROS 2 Humble + Arduino. YOLOv8 lane/obstacle detection, RPLIDAR fusion, lattice planning + pure pursuit steering. (C++ · Python)
+**[g1-real-nav](https://github.com/namjunhyun/g1-real-nav)** — Real-hardware navigation for Unitree G1
+Livox MID360 + FAST-LIO2 mapping, Nav2 waypoint and room-level navigation, UDP velocity bridge, YOLO-World open-vocabulary object check, and a JSON-over-TCP API for high-level modules. (Python · ROS 2)
 
 **Unitree G1 Humanoid** *(private)*
 - **Locomotion RL** — G1 walking policy trained in Isaac Lab
 - **Sim2Sim** — Isaac Lab policy transferred to and validated in MuJoCo
 - **Motion tracking** — human dance video → retargeting → tracking policy, deployed on the real robot
-- **Autonomous navigation** — FAST-LIO + Nav2 stack on the real G1, waypoint navigation
 
 ---
 

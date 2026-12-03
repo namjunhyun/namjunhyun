@@ -19,10 +19,12 @@ Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to rec
 **[g1-real-nav](https://github.com/namjunhyun/g1-real-nav)** — Real-hardware navigation for Unitree G1
 Livox MID360 + FAST-LIO2 mapping, Nav2 waypoint and room-level navigation, UDP velocity bridge, YOLO-World open-vocabulary object check, and a JSON-over-TCP API for high-level modules. (Python · ROS 2)
 
+**[g1-dance](https://github.com/namjunhyun/g1-dance)** — Dance video → Unitree G1 whole-body dance
+GVHMR human motion recovery, GMR retargeting with arm IK fixes, BeyondMimic / SONIC tracking, MuJoCo sim2sim, real-robot run. (Python · Isaac Lab · MuJoCo)
+
 **Unitree G1 Humanoid** *(private)*
 - **Locomotion RL** — G1 walking policy trained in Isaac Lab
 - **Sim2Sim** — Isaac Lab policy transferred to and validated in MuJoCo
-- **Motion tracking** — human dance video → retargeting → tracking policy, deployed on the real robot
 
 ---
 

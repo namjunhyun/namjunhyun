@@ -16,7 +16,7 @@ Real-time prediction of drift risk during ORB-SLAM3 runs. (Python · C++)
 **[MoLBWA](https://github.com/namjunhyun/MoLBWA)** — Wearable gaze-in-world 3D mapping
 Combines IR eye-tracking gaze vectors with stereo-inertial SLAM head pose to recover, in real time, the 3D point the user is looking at. (Python · C++)
 
-**[g1-real-nav](https://github.com/namjunhyun/g1-real-nav)** — Real-hardware navigation for Unitree G1
+**[g1-nav-stack](https://github.com/namjunhyun/g1-nav-stack)** — Real-hardware navigation for Unitree G1
 Livox MID360 + FAST-LIO2 mapping, Nav2 waypoint and room-level navigation, UDP velocity bridge, YOLO-World open-vocabulary object check, and a JSON-over-TCP API for high-level modules. (Python · ROS 2)
 
 **[g1-dance](https://github.com/namjunhyun/g1-dance)** — Dance video → Unitree G1 whole-body dance
